@@ -1,0 +1,13 @@
+target/
+*.class
+*.jar
+*.log
+.env
+logs/
+*.iml
+.idea/
+.vscode/
+.DS_Store
+sip-debug.log
+sip-server.log
+dependency-reduced-pom.xml

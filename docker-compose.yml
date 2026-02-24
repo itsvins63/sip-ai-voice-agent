@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  sip-ai-voice-agent:
+    build: .
+    container_name: sip-ai-voice-agent
+    env_file: .env
+    ports:
+      - "5060:5060/udp"
+      - "5060:5060/tcp"
+      - "20000-20100:20000-20100/udp"
+    network_mode: host  # Recommended for RTP - avoids NAT issues
+    restart: unless-stopped
+    volumes:
+      - ./logs:/app/logs
